@@ -78,15 +78,15 @@ class TimetableData {
 
   static List<TimeSlot> _createDefaultTimeSlots() {
     return [
-      TimeSlot(time: '7:00 - 7:30', subject: 'Assembly', color: Color(0xFF667eea)),
-      TimeSlot(time: '7:30 - 8:00', subject: 'P.E', color: Color(0xFF764ba2)),
+      TimeSlot(time: '7:00 - 7:30'),
+      TimeSlot(time: '7:30 - 8:00'),
       TimeSlot(time: '8:00 - 9:00'),
       TimeSlot(time: '9:00 - 10:00'),
       TimeSlot(time: '10:00 - 10:30'),
-      TimeSlot(time: '10:30 - 11:30', subject: 'Break', color: Color(0xFFa8edea)),
+      TimeSlot(time: '10:30 - 11:30'),
       TimeSlot(time: '11:30 - 12:30'),
       TimeSlot(time: '12:30 - 1:00'),
-      TimeSlot(time: '1:00 - 2:00', subject: 'Lunch Break', color: Color(0xFFfed6e3)),
+      TimeSlot(time: '1:00 - 2:00'),
       TimeSlot(time: '2:00 - 3:00'),
     ];
   }
